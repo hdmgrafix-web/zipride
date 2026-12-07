@@ -1,0 +1,24 @@
+{
+  "name": "zipride-sa",
+  "version": "2.0.0",
+  "description": "ZipRide \u2013 South African E-Hailing App",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "serve": "npx serve dist -p 3000",
+    "deploy": "./deploy.sh netlify",
+    "docker": "./deploy.sh docker"
+  },
+  "keywords": [
+    "e-hailing",
+    "rideshare",
+    "south-africa",
+    "pwa"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
